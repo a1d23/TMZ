@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Mobile Zone – Buy &amp; Sell Mobile Phones in Arumbakkam, Chennai</title>
+<meta name="claude:search" content="Website for The Mobile Zone, a mobile shop in Arumbakkam, Chennai that buys second hand phones, laptops and all-in-one PCs and sells mobiles and computers. Visitors choose a device type and brand, send a sell, buy or repair enquiry on WhatsApp, and see the shop address, opening time and directions. Styled as glassmorphism: frosted translucent cards floating over a soft drifting gradient background with yellow and teal accents.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F5F6EF;--surface:#FFFFFF;--ink:#0F2423;--muted:#56665F;--line:#D8DCCF;--accent:#F2B01E;--accent-ink:#2A1E00;--deep:#0F2E2C;--deep-ink:#F5F6EF;--wa:#14803C;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0C1A19;--surface:#132826;--ink:#EEF1E6;--muted:#9FB0A8;--line:#27403C;--accent:#F2B01E;--accent-ink:#2A1E00;--deep:#071211;--deep-ink:#EEF1E6;--wa:#2FBF6A;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0C1A19;--surface:#132826;--ink:#EEF1E6;--muted:#9FB0A8;--line:#27403C;--deep:#071211;--deep-ink:#EEF1E6;--wa:#2FBF6A;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "DM Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","DM Sans",system-ui,sans-serif;line-height:1.1;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+.logo{font:800 20px "Bricolage Grotesque",sans-serif;text-decoration:none;display:flex;align-items:center;gap:8px}
+.logo i{width:14px;height:22px;border:3px solid var(--ink);border-radius:4px;display:inline-block;position:relative}
+.logo i::after{content:"";position:absolute;left:50%;bottom:2px;width:4px;height:4px;margin-left:-2px;background:var(--accent);border-radius:50%}
+nav{display:flex;gap:20px;font-weight:500;font-size:15px}
+nav a{text-decoration:none;color:var(--muted)}nav a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:10px;padding:13px 20px;font:700 16px "DM Sans",sans-serif;cursor:pointer;text-decoration:none;min-height:48px}
+.btn-main{background:var(--accent);color:var(--accent-ink)}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-line{background:transparent;border:2px solid var(--ink);color:var(--ink)}
+.btn:hover{filter:brightness(1.07)}
+.hero{padding:56px 0 48px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:start}
+.hero h1{font-size:clamp(40px,6vw,72px);font-weight:800;letter-spacing:-.02em}
+.hero p.lead{font-size:19px;color:var(--muted);max-width:30em;margin:20px 0 28px}
+.badges{display:flex;flex-wrap:wrap;gap:10px}
+.badge{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:500}
+.badge b{color:var(--ink)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:26px;box-shadow:0 10px 30px -18px rgba(15,36,35,.5)}
+.tabs{display:flex;background:var(--bg);border-radius:10px;padding:4px;margin-bottom:20px}
+.tabs button{flex:1;border:0;background:transparent;padding:11px;border-radius:8px;font:700 15px "DM Sans",sans-serif;color:var(--muted);cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--ink);color:var(--bg)}
+label{display:block;font-weight:700;font-size:14px;margin:14px 0 6px}
+input,select,textarea{width:100%;font:400 16px "DM Sans",sans-serif;padding:12px 13px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.err{color:#C0392B;font-size:14px;min-height:20px;margin:8px 0 0}
+@media (prefers-color-scheme:dark){.err{color:#FF8A7A}}
+.note{font-size:13px;color:var(--muted);margin:10px 0 0}
+section{padding:64px 0}
+section h2{font-size:clamp(30px,4vw,44px);font-weight:800;margin-bottom:12px;letter-spacing:-.01em}
+.sub{color:var(--muted);max-width:36em;margin:0 0 32px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.panel{border:1px solid var(--line);border-radius:16px;padding:28px;background:var(--surface)}
+.panel h3{font-size:24px;margin-bottom:10px}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:22px}
+.three .panel h3{font-size:20px}
+.three .panel p{margin:0;color:var(--muted);font-size:16px}
+.panel ul{padding-left:20px;margin:12px 0 0;color:var(--muted)}
+.deep{background:var(--deep);color:var(--deep-ink)}
+.deep .sub{color:#B7C6BE}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;list-style:none;padding:0;margin:0;counter-reset:s}
+.steps li{counter-increment:s;border-top:3px solid var(--accent);padding-top:14px}
+.steps li::before{content:counter(s);font:800 34px "Bricolage Grotesque",sans-serif;color:var(--accent);display:block}
+.steps b{display:block;font-size:18px;margin:4px 0}
+.steps span{color:#B7C6BE;font-size:15px}
+.visit{display:grid;grid-template-columns:1.1fr .9fr;gap:28px}
+.visit address{font-style:normal;font-size:20px;line-height:1.5;margin:12px 0 20px}
+.actions{display:flex;flex-wrap:wrap;gap:10px}
+dl{margin:0}dt{font-weight:700;margin-top:16px}dd{margin:2px 0 0;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:28px 0;font-size:14px;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:10px;font-weight:500;opacity:0;pointer-events:none;transition:opacity .2s;z-index:9;max-width:90vw}
+.toast.on{opacity:1}
+@media (max-width:860px){
+ .hero .wrap,.two,.three,.visit{grid-template-columns:1fr}
+ .steps{grid-template-columns:1fr 1fr}
+ header .wrap{flex-wrap:wrap;height:auto;padding-top:10px;padding-bottom:6px}
+ nav{order:3;width:100%;overflow-x:auto;white-space:nowrap;gap:18px;padding-bottom:6px}
+ .split{grid-template-columns:1fr}
+ .hero{padding-top:34px}
+}
+@media (max-width:480px){.row{grid-template-columns:1fr}.steps{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.toast{transition:none}}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.alt{background:var(--surface);border-block:1px solid var(--line)}
+.alt .panel{background:var(--bg)}
+.sub+.btn{margin-top:4px}
+
+/* Glass theme */
+:root{--glass:rgba(255,255,255,.52);--glass-line:rgba(255,255,255,.85);--field:rgba(255,255,255,.65);--hl:rgba(255,255,255,.55);--o1:rgba(242,176,30,.5);--o2:rgba(110,210,180,.55);--o3:rgba(130,180,245,.45);--ring:rgba(15,36,35,.10)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--glass:rgba(255,255,255,.07);--glass-line:rgba(255,255,255,.16);--field:rgba(255,255,255,.06);--hl:rgba(255,255,255,.16);--o1:rgba(242,176,30,.28);--o2:rgba(23,165,137,.40);--o3:rgba(60,110,200,.35);--ring:rgba(0,0,0,.35)}}
+:root[data-theme="dark"]{--glass:rgba(255,255,255,.07);--glass-line:rgba(255,255,255,.16);--field:rgba(255,255,255,.06);--hl:rgba(255,255,255,.16);--o1:rgba(242,176,30,.28);--o2:rgba(23,165,137,.40);--o3:rgba(60,110,200,.35);--ring:rgba(0,0,0,.35)}
+@supports not (backdrop-filter:blur(1px)){:root{--glass:rgba(255,255,255,.9);--field:#fff}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--glass:#16302d;--field:#0f2623}}:root[data-theme="dark"]{--glass:#16302d;--field:#0f2623}}
+.orbs{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.orbs i{position:absolute;border-radius:50%;filter:blur(70px);animation:drift 22s ease-in-out infinite alternate}
+.orbs i:nth-child(1){width:46vmax;height:46vmax;left:-12vmax;top:-10vmax;background:var(--o1)}
+.orbs i:nth-child(2){width:40vmax;height:40vmax;right:-10vmax;top:30vh;background:var(--o2);animation-delay:-7s}
+.orbs i:nth-child(3){width:38vmax;height:38vmax;left:18vw;bottom:-16vmax;background:var(--o3);animation-delay:-14s}
+@keyframes drift{to{transform:translate3d(60px,-40px,0) scale(1.12)}}
+header{background:color-mix(in srgb,var(--bg) 55%,transparent);-webkit-backdrop-filter:blur(20px) saturate(170%);backdrop-filter:blur(20px) saturate(170%);border-bottom:1px solid var(--glass-line)}
+.card,.panel,.badge,.steps li{background:var(--glass);border:1px solid var(--glass-line);-webkit-backdrop-filter:blur(18px) saturate(160%);backdrop-filter:blur(18px) saturate(160%);box-shadow:0 18px 50px -24px var(--ring),inset 0 1px 0 var(--hl)}
+.card,.panel{position:relative;overflow:hidden;border-radius:22px;transition:border-color .3s,box-shadow .3s}
+.card::after,.panel::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(280px circle at var(--mx,50%) var(--my,-20%),var(--hl),transparent 65%)}
+.card:hover::after,.panel:hover::after{opacity:1}
+.card:hover,.panel:hover{box-shadow:0 24px 60px -22px var(--ring),inset 0 1px 0 var(--hl),0 0 0 1px var(--glass-line)}
+.alt{background:color-mix(in srgb,var(--bg) 30%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-block:1px solid var(--glass-line)}
+.alt .panel{background:var(--glass)}
+.deep{background:linear-gradient(135deg,rgba(7,18,17,.88),rgba(15,46,44,.8));-webkit-backdrop-filter:blur(24px);backdrop-filter:blur(24px);border-block:1px solid rgba(255,255,255,.14)}
+.steps li{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-top:3px solid var(--accent);border-radius:16px;padding:20px;box-shadow:inset 0 1px 0 rgba(255,255,255,.18)}
+.tabs{background:color-mix(in srgb,var(--ink) 8%,transparent);border:1px solid var(--glass-line);border-radius:14px}
+.tabs button{border-radius:10px;transition:background .25s,color .25s}
+input,select,textarea{background:var(--field);border:1px solid var(--glass-line);border-radius:12px;box-shadow:inset 0 1px 2px var(--ring);transition:border-color .2s,box-shadow .2s}
+input:focus,select:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 40%,transparent)}
+.btn{border-radius:14px;transition:transform .2s,box-shadow .2s,filter .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-main{background:linear-gradient(135deg,#FFD25E,#F2B01E 55%,#E39A0B);box-shadow:0 10px 26px -10px rgba(242,176,30,.8),inset 0 1px 0 rgba(255,255,255,.55)}
+.btn-wa{background:linear-gradient(135deg,#17934A,#0E6B34);color:#fff;box-shadow:0 10px 26px -10px rgba(20,128,60,.8),inset 0 1px 0 rgba(255,255,255,.3)}
+.btn-line{background:var(--glass);border:1.5px solid color-mix(in srgb,var(--ink) 30%,transparent);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.hero h1{text-shadow:0 2px 30px color-mix(in srgb,var(--accent) 30%,transparent)}
+footer{border-top:1px solid var(--glass-line);background:color-mix(in srgb,var(--bg) 40%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.orbs i{animation:none}.reveal{opacity:1;transform:none;transition:none}}
+
+/* Advanced extras */
+.hr{display:flex;align-items:center;gap:8px}
+.icon-btn{width:46px;height:46px;border-radius:14px;border:1px solid var(--glass-line);background:var(--glass);color:var(--ink);font-size:20px;cursor:pointer;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+nav a{padding:6px 0;transition:color .2s,box-shadow .2s}
+nav a.active{color:var(--ink);box-shadow:inset 0 -2px 0 var(--accent)}
+.prog{position:fixed;top:0;left:0;right:0;height:3px;z-index:20;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--accent),#2FBF6A)}
+.stats{padding:0 0 28px}
+.stats .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.stat{padding:22px;border-radius:20px;background:var(--glass);border:1px solid var(--glass-line);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);box-shadow:inset 0 1px 0 var(--hl)}
+.stat b{display:block;font:800 clamp(32px,5vw,52px)/1 "Bricolage Grotesque",sans-serif;margin-bottom:6px}
+.stat .star{font-style:normal;color:var(--accent);margin-left:4px}
+.stat>span{color:var(--muted);font-size:15px}
+.marq{overflow:hidden;padding:4px 0 40px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.marq p{margin:0 0 14px;text-align:center;color:var(--muted);font-size:14px}
+.track{display:flex;width:max-content;animation:scrollx 50s linear infinite}
+.marq:hover .track{animation-play-state:paused}
+.track span{margin-right:12px;padding:10px 22px;border-radius:999px;background:var(--glass);border:1px solid var(--glass-line);font-weight:700;white-space:nowrap;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+@keyframes scrollx{to{transform:translateX(-50%)}}
+.faq{max-width:780px;display:grid;gap:12px}
+.faq details{border-radius:18px;background:var(--glass);border:1px solid var(--glass-line);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);padding:0 22px;box-shadow:inset 0 1px 0 var(--hl)}
+.faq summary{cursor:pointer;list-style:none;padding:18px 0;font-weight:700;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:48px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:26px;line-height:1;transition:transform .25s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{margin:0 0 18px;color:var(--muted)}
+.dock{position:fixed;z-index:8;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));display:flex;gap:8px;padding:8px;border-radius:20px;background:var(--glass);border:1px solid var(--glass-line);-webkit-backdrop-filter:blur(22px) saturate(170%);backdrop-filter:blur(22px) saturate(170%);box-shadow:0 18px 50px -16px var(--ring),inset 0 1px 0 var(--hl)}
+.dock a{flex:1;text-align:center;padding:12px 8px;border-radius:14px;font-weight:700;font-size:15px;text-decoration:none;min-height:46px;display:flex;align-items:center;justify-content:center}
+.d-call{background:linear-gradient(135deg,#FFD25E,#F2B01E 55%,#E39A0B);color:var(--accent-ink)}
+.d-wa{background:linear-gradient(135deg,#17934A,#0E6B34);color:#fff}
+.d-dir{border:1.5px solid color-mix(in srgb,var(--ink) 30%,transparent)}
+@media (min-width:861px){.dock{left:auto;right:22px;bottom:22px}.dock a{flex:none;padding:12px 20px}}
+.toast{bottom:calc(92px + env(safe-area-inset-bottom,0px))}
+footer{padding-bottom:100px}
+@media (max-width:480px){.stat{padding:16px 14px}.stat>span{font-size:13px}.stats .wrap{gap:10px}}
+@media (prefers-reduced-motion:reduce){.track{animation:none;width:auto;flex-wrap:wrap;justify-content:center}.prog{display:none}}
+
+/* Dropdown list colours */
+:root{--opt:#fff;--rot:#A86B00}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--opt:#132826;--rot:#F2B01E}}
+:root[data-theme="dark"]{--opt:#132826;--rot:#F2B01E}
+select option,select optgroup{background:var(--opt);color:var(--ink)}
+/* Headline word, parallax, repair widget */
+.rot{display:inline-block;color:var(--rot);transition:opacity .35s ease,transform .35s ease}
+.rot.out{opacity:0;transform:translateY(10px)}
+.orbs{inset:-40px;transform:translate3d(var(--px,0px),var(--py,0px),0);transition:transform .7s ease-out}
+.rq{margin-top:22px;padding-top:18px;border-top:1px solid var(--glass-line)}
+.rq-t{margin:0 0 10px;font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--glass-line);background:var(--field);color:var(--ink);border-radius:999px;padding:9px 15px;font:500 14px "DM Sans",sans-serif;cursor:pointer;min-height:40px;transition:background .2s,color .2s,transform .2s}
+.chip:hover{transform:translateY(-1px)}
+.chip[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);font-weight:700}
+@media (prefers-reduced-motion:reduce){.rot{transition:none}.orbs{transition:none}}
+</style>
+</head>
+<body>
+<div class="orbs" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="prog" id="prog" aria-hidden="true"></div>
+<header>
+ <div class="wrap">
+  <a class="logo" href="#top"><i></i>The Mobile Zone</a>
+  <nav aria-label="Main"><a href="#sell">Sell</a><a href="#buy">Buy</a><a href="#repairs">Repairs</a><a href="#accessories">Accessories</a><a href="#computers">Laptops &amp; PCs</a><a href="#visit">Visit us</a></nav>
+  <div class="hr"><button class="icon-btn" id="theme" type="button" aria-label="Switch between light and dark theme">◐</button><a class="btn btn-wa" href="#enquire" data-wa="Hi, I have a question for The Mobile Zone.">WhatsApp</a></div>
+ </div>
+</header>
+
+<main id="top">
+<div class="hero">
+ <div class="wrap">
+  <div>
+   <h1>Sell your old <span class="rot" id="rot">phone</span> today. Buy a better one tomorrow.</h1>
+   <p class="lead">A trusted mobile shop in Arumbakkam, Chennai. We buy second hand phones and sell new and pre-owned mobiles, and we’ve been doing it for 21 years.</p>
+   <div class="badges">
+    <span class="badge"><b>4.1</b> from 288 ratings</span>
+    <span class="badge"><b>21 years</b> in business</span>
+    <span class="badge">Verified on Justdial</span>
+   </div>
+  </div>
+
+  <div class="card" id="enquire">
+   <div class="tabs" role="tablist" aria-label="Enquiry type">
+    <button role="tab" aria-selected="true" id="tab-sell" data-mode="sell">I want to sell</button>
+    <button role="tab" aria-selected="false" id="tab-buy" data-mode="buy">I want to buy</button>
+   </div>
+   <div id="form">
+    <label for="dev" style="margin-top:0">Device type</label>
+    <select id="dev"><option value="phone">Mobile phone</option><option value="laptop">Laptop</option><option value="aio">All-in-one PC</option></select>
+    <div class="row">
+     <div><label for="brand" id="l-brand">Brand</label><select id="brand"><option value="">Select brand</option><option>Apple</option><option>Samsung</option><option>vivo</option><option>iQOO</option><option>OPPO</option><option>realme</option><option>OnePlus</option><option>Xiaomi</option><option>Redmi</option><option>POCO</option><option>Motorola</option><option>Nothing</option><option>Infinix</option><option>Other</option></select></div>
+     <div><label for="model" id="l-model">Model</label><input id="model" placeholder="e.g. Galaxy S21 or iPhone 13" autocomplete="off"></div>
+    </div>
+    <div id="sell-only">
+     <div class="row">
+      <div><label for="cond">Condition</label><select id="cond"><option>Like new</option><option selected>Good, light scratches</option><option>Fair, visible wear</option><option>Cracked screen or not working</option></select></div>
+      <div><label for="store">Storage</label><select id="store"><option value="">Not sure</option><option>32 GB</option><option>64 GB</option><option>128 GB</option><option>256 GB</option><option>512 GB or more</option></select></div>
+     </div>
+     <label for="acc">What comes with it?</label>
+     <select id="acc"><option>Phone, box and charger</option><option selected>Phone and charger</option><option>Phone only</option></select>
+    </div>
+    <div id="buy-only" hidden>
+     <label for="budget">Your budget (₹)</label>
+     <input id="budget" inputmode="numeric" placeholder="e.g. 15000">
+     <label for="kind">Looking for</label>
+     <select id="kind"><option>New phone</option><option>Second hand phone</option><option>Either is fine</option></select>
+    </div>
+    <label for="name">Your name</label>
+    <input id="name" autocomplete="name" placeholder="Name">
+    <p class="err" id="err" role="alert"></p>
+    <button class="btn btn-wa" id="send" type="button" style="width:100%">Send on WhatsApp</button>
+    <p class="note" id="note">This opens WhatsApp with your details filled in. We’ll reply with an offer once we’ve seen the phone.</p>
+   </div>
+  </div>
+ </div>
+</div>
+
+<div class="stats">
+ <div class="wrap">
+  <div class="stat"><b><span data-to="4.1" data-dec="1">4.1</span><em class="star">★</em></b><span>Customer rating</span></div>
+  <div class="stat"><b><span data-to="288">288</span></b><span>Ratings on Justdial</span></div>
+  <div class="stat"><b><span data-to="21">21</span></b><span>Years in business</span></div>
+ </div>
+</div>
+<div class="marq" role="group" aria-label="Brands you can enquire about"><p>Brands you can enquire about</p><div class="track" id="track" aria-hidden="true"></div></div>
+
+<section id="sell">
+ <div class="wrap split">
+  <div><h2>Sell your phone</h2><p class="sub">We buy second hand phones. Bring in a phone you’ve upgraded from and get a fair offer once we’ve checked it.</p><a class="btn btn-main" href="#enquire">Get an offer</a></div>
+  <div class="panel"><h3>What we buy</h3><ul><li>All major brands, from iPhones to budget Androids</li><li>Working phones and phones with screen damage</li><li>Payment on the spot once you accept the offer</li></ul></div>
+ </div>
+</section>
+
+<section id="how" class="deep">
+ <div class="wrap">
+  <h2>Selling your phone takes four steps</h2>
+  <p class="sub">No long forms and no waiting on courier pickups.</p>
+  <ol class="steps">
+   <li><b>Send the details</b><span>Fill in the form above. It takes under a minute.</span></li>
+   <li><b>Get a first reply</b><span>We message you on WhatsApp to confirm what we need to see.</span></li>
+   <li><b>Bring it to the shop</b><span>We check the phone with you standing there.</span></li>
+   <li><b>Get paid</b><span>If you accept the offer, you’re paid on the spot.</span></li>
+  </ol>
+  <p style="margin:28px 0 0;color:#B7C6BE;font-size:15px">Remember to sign out of your Apple, Google or Samsung account and back up your data before you come in.</p>
+ </div>
+</section>
+
+<section id="buy" class="alt">
+ <div class="wrap split">
+  <div><h2>Buy a phone</h2><p class="sub">New and pre-owned mobiles in the shop. Walk in, hold the phone, compare, then decide.</p><a class="btn btn-wa" href="#" data-wa="Hi, I’m looking to buy a phone. What do you have available?">Ask what’s available</a></div>
+  <div class="panel"><h3>How we help</h3><ul><li>New and pre-owned phones in every budget</li><li>Tell us what you need and we’ll suggest options</li><li>Trade in your old phone against a new one</li></ul></div>
+ </div>
+</section>
+
+<section id="repairs">
+ <div class="wrap split">
+  <div><h2>Phone repairs</h2><p class="sub">Cracked screen, battery trouble or a phone that won’t switch on? Bring it in and we’ll look at it.</p><a class="btn btn-wa" href="#" data-wa="Hi, my phone needs a repair. Can you take a look?">Ask about a repair</a></div>
+  <div class="panel"><h3>Common repairs</h3><ul><li>Screen damage</li><li>Battery problems</li><li>Phones that won’t switch on or charge</li></ul>
+   <div class="rq">
+    <p class="rq-t">Tell us what’s wrong</p>
+    <div class="chips" id="chips" role="group" aria-label="Problems">
+     <button type="button" class="chip" aria-pressed="false">Cracked screen</button>
+     <button type="button" class="chip" aria-pressed="false">Battery problem</button>
+     <button type="button" class="chip" aria-pressed="false">Not charging</button>
+     <button type="button" class="chip" aria-pressed="false">Won’t switch on</button>
+     <button type="button" class="chip" aria-pressed="false">Water damage</button>
+     <button type="button" class="chip" aria-pressed="false">Software issue</button>
+    </div>
+    <label for="rdev">Device and model</label>
+    <input id="rdev" placeholder="e.g. Redmi Note 11 or HP Pavilion 15" autocomplete="off">
+    <p class="err" id="rerr" role="alert"></p>
+    <button class="btn btn-wa" id="rsend" type="button" style="width:100%">Send repair enquiry</button>
+   </div></div>
+ </div>
+</section>
+
+<section id="accessories" class="alt">
+ <div class="wrap split">
+  <div><h2>Accessories</h2><p class="sub">Everything to go with your phone, available in the shop.</p><a class="btn btn-wa" href="#" data-wa="Hi, I’m looking for phone accessories. What do you have?">Ask about accessories</a></div>
+  <div class="panel"><h3>In the shop</h3><ul><li>Chargers and cables</li><li>Cases and screen guards</li><li>Earphones</li></ul></div>
+ </div>
+</section>
+
+<section id="computers">
+ <div class="wrap split">
+  <div><h2>Laptops &amp; all-in-one PCs</h2><p class="sub">Looking for a laptop for study, work or home, or an all-in-one PC that saves desk space? Tell us what you need and your budget. You can also sell us your old one.</p><div class="actions"><a class="btn btn-wa" href="#" data-wa="Hi, I’m looking for a laptop or all-in-one PC. Can you tell me what’s available?">Ask about laptops &amp; PCs</a><a class="btn btn-line" href="#enquire">Sell my laptop or PC</a></div></div>
+  <div class="panel"><h3>Brands you can enquire about</h3><ul><li>Laptops: HP, Dell, Lenovo, ASUS, Acer, Apple, MSI, Samsung, Microsoft, Xiaomi, Infinix, Avita</li><li>All-in-one PCs: HP, Dell, Lenovo, ASUS, Acer, Apple, MSI</li><li>Use the form at the top to sell or buy: choose Laptop or All-in-one PC under Device type</li></ul></div>
+ </div>
+</section>
+
+<section id="faq" class="alt">
+ <div class="wrap">
+  <h2>Questions people ask</h2>
+  <div class="faq">
+   <details><summary>How do I sell my phone, laptop or PC?</summary><p>Fill in the form at the top of the page, choose the device and send it on WhatsApp. We’ll reply, then you bring the device to the shop and we check it with you. If you accept the offer, you’re paid on the spot.</p></details>
+   <details><summary>Do you buy phones with a cracked screen?</summary><p>Yes, we look at phones with screen damage as well as working ones. Mention the damage in your message so we can give you a better idea.</p></details>
+   <details><summary>Is the price final before I come to the shop?</summary><p>No. The final price is confirmed after we check the device in the shop.</p></details>
+   <details><summary>What should I do before bringing my device?</summary><p>Back up your data and sign out of your Apple, Google or Samsung account.</p></details>
+   <details><summary>Where is the shop?</summary><p>No R 33, Near Water Tank, MMDA Colony Main Road, Arumbakkam, Chennai – 600106, Tamil Nadu.</p></details>
+  </div>
+ </div>
+</section>
+
+<section id="visit">
+ <div class="wrap">
+  <h2>Visit the shop</h2>
+  <div class="visit">
+   <div>
+    <address id="addr">No R 33, Near Water Tank, MMDA Colony Main Road, Arumbakkam, Chennai – 600106, Tamil Nadu</address>
+    <div class="actions">
+     <a class="btn btn-main" href="tel:+919884297469">Call 98842 97469</a>
+     <a class="btn btn-line" id="dir" target="_blank" rel="noopener" href="#">Get directions</a>
+     <button class="btn btn-line" id="copy" type="button">Copy address</button>
+     <a class="btn btn-wa" href="#" data-wa="Hi, I’d like to visit The Mobile Zone. Are you open now?">Ask if we’re open</a>
+    </div>
+   </div>
+   <div class="panel">
+    <dl>
+     <dt>Opening time</dt><dd>Opens at 9:00 am</dd>
+     <dt>Landmark</dt><dd>Near the water tank on MMDA Colony Main Road</dd>
+     <dt>Listed as</dt><dd>Second hand mobile phone buyers and mobile phone dealers</dd>
+    </dl>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap"><span>© <span id="yr">2026</span> The Mobile Zone, Arumbakkam, Chennai</span><span>Prices are confirmed after the phone is checked in the shop.</span></div>
+</footer>
+<div class="dock" role="navigation" aria-label="Quick contact">
+ <a class="d-call" href="tel:+919884297469">Call</a>
+ <a class="d-wa" href="#" data-wa="Hi, I have a question for The Mobile Zone.">WhatsApp</a>
+ <a class="d-dir" id="dockdir" href="#" target="_blank" rel="noopener">Directions</a>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+// Set the shop's WhatsApp number here in international format, digits only (e.g. "919876543210").
+var PHONE = "919884297469";
+
+var mode = "sell";
+function syncModel(){
+  var o=$("brand").value==="Other";
+  $("l-model").textContent=o?"Brand and model":(mode==="sell"?"Model":"Model (optional)");
+  $("model").placeholder=o?DEV[$("dev").value].other:DEV[$("dev").value].ph;
+}
+function validModel(m){return m.length>=2&&m.length<=40&&/[a-z0-9]/i.test(m)&&!/^(.)\1+$/.test(m)}
+var $ = function(id){return document.getElementById(id)};
+var toastEl = $("toast"), tt;
+function toast(m){toastEl.textContent=m;toastEl.classList.add("on");clearTimeout(tt);tt=setTimeout(function(){toastEl.classList.remove("on")},3200)}
+function waLink(text){return "https://wa.me/"+PHONE+"?text="+encodeURIComponent(text)}
+function openWA(text){
+  if(!PHONE){toast("WhatsApp number isn’t set yet. Add it in the PHONE line of the page.");return}
+  window.open(waLink(text),"_blank","noopener");
+}
+document.querySelectorAll("[data-wa]").forEach(function(a){
+  a.addEventListener("click",function(e){e.preventDefault();openWA(a.getAttribute("data-wa"))});
+});
+document.querySelectorAll(".tabs button").forEach(function(b){
+  b.addEventListener("click",function(){
+    mode=b.dataset.mode;
+    document.querySelectorAll(".tabs button").forEach(function(x){x.setAttribute("aria-selected",x===b)});
+    $("sell-only").hidden=mode!=="sell";$("buy-only").hidden=mode!=="buy";
+    $("l-brand").textContent=mode==="sell"?"Brand":"Preferred brand (optional)";
+    syncModel();
+    $("send").textContent="Send on WhatsApp";$("err").textContent="";
+  });
+});
+var DEV={
+ phone:{n:"mobile phone",w:"Phone",ph:"e.g. Galaxy S21 or iPhone 13",other:"e.g. Google Pixel 7",st:["Not sure","32 GB","64 GB","128 GB","256 GB","512 GB or more"],br:["Apple","Samsung","vivo","iQOO","OPPO","realme","OnePlus","Xiaomi","Redmi","POCO","Motorola","Nothing","Infinix"]},
+ laptop:{n:"laptop",w:"Laptop",ph:"e.g. HP Pavilion 15 or MacBook Air",other:"e.g. brand and model name",st:["Not sure","128 GB","256 GB","512 GB","1 TB or more"],br:["HP","Dell","Lenovo","ASUS","Acer","Apple","MSI","Samsung","Microsoft","Xiaomi","Infinix","Avita"]},
+ aio:{n:"all-in-one PC",w:"All-in-one PC",ph:"e.g. HP All-in-One 24 or iMac",other:"e.g. brand and model name",st:["Not sure","256 GB","512 GB","1 TB","2 TB or more"],br:["HP","Dell","Lenovo","ASUS","Acer","Apple","MSI"]}
+};
+function opts(a,sel){return a.map(function(x,i){return "<option"+(i===sel?" selected":"")+">"+x+"</option>"}).join("")}
+function setDev(){
+  var d=DEV[$("dev").value];
+  $("brand").innerHTML='<option value="">Select brand</option>'+opts(d.br.concat(["Other"]),-1);
+  $("store").innerHTML=d.st.map(function(x,i){return '<option value="'+(i?x:"")+'">'+x+"</option>"}).join("");
+  $("acc").innerHTML=opts([d.w+", box and charger",d.w+" and charger",d.w+" only"],1);
+  $("kind").innerHTML=opts(["New "+d.n,"Second hand "+d.n,"Either is fine"],-1);
+  syncModel();
+}
+$("dev").addEventListener("change",setDev);
+$("brand").addEventListener("change",syncModel);
+$("send").addEventListener("click",function(){
+  var b=$("brand").value.trim(),m=$("model").value.trim(),n=$("name").value.trim(),msg,isOther=b==="Other";
+  if(!n){$("err").textContent="Enter your name so we know who to reply to.";$("name").focus();return}
+  if(mode==="sell"){
+    if(!b){$("err").textContent="Select the brand from the list.";$("brand").focus();return}
+    if(!validModel(m)||(isOther&&m.split(/\s+/).length<2)){$("err").textContent=(isOther?"Enter the brand and model of the device.":"Enter the real model name, for example "+DEV[$("dev").value].ph.replace("e.g. ","")+".");$("model").focus();return}
+    msg="Hi The Mobile Zone, I'm "+n+". I want to sell my "+DEV[$("dev").value].n+": "+(isOther?"":b+" ")+m+".\nCondition: "+$("cond").value+"\nStorage: "+($("store").value||"not sure")+"\nIncludes: "+$("acc").value+"\nCan you give me an idea of the offer?";
+  }else{
+    if(m&&!validModel(m)){$("err").textContent="Enter a real model name or leave the model empty.";$("model").focus();return}
+    var bu=$("budget").value.replace(/[^0-9]/g,"");
+    if(!bu){$("err").textContent="Enter your budget so we can suggest phones.";$("budget").focus();return}
+    msg="Hi The Mobile Zone, I'm "+n+". I'm looking to buy a "+DEV[$("dev").value].n+".\nBudget: ₹"+bu+"\nLooking for: "+$("kind").value+(b||m?"\nInterested in: "+((isOther?"":b)+" "+m).trim():"")+"\nWhat do you have available?";
+  }
+  $("err").textContent="";openWA(msg);
+});
+var addr=$("addr").textContent.trim();
+$("dir").href="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent("The Mobile Zone, "+addr);
+$("copy").addEventListener("click",function(){
+  function ok(){toast("Address copied")}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(addr).then(ok,function(){toast("Couldn’t copy. Select the address and copy it manually.")})}
+  else{toast("Couldn’t copy. Select the address and copy it manually.")}
+});
+$("yr").textContent=new Date().getFullYear();
+
+(function(){
+  var els=document.querySelectorAll(".card,.panel,.steps li,.hero .wrap>div,section h2,.stat,.faq details");
+  document.querySelectorAll(".card,.panel").forEach(function(c){c.addEventListener("pointermove",function(e){var r=c.getBoundingClientRect();c.style.setProperty("--mx",(e.clientX-r.left)+"px");c.style.setProperty("--my",(e.clientY-r.top)+"px")})});
+  if(!("IntersectionObserver" in window)||matchMedia("(prefers-reduced-motion:reduce)").matches)return;
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.1});
+  els.forEach(function(el){el.classList.add("reveal");io.observe(el)});
+})();
+
+(function(){
+  var reduced=matchMedia("(prefers-reduced-motion:reduce)").matches;
+  // theme toggle
+  var root=document.documentElement,tb=$("theme");
+  function isDark(){var t=root.getAttribute("data-theme");return t?t==="dark":matchMedia("(prefers-color-scheme:dark)").matches}
+  tb.setAttribute("aria-pressed",isDark());
+  tb.addEventListener("click",function(){var n=isDark()?"light":"dark";root.setAttribute("data-theme",n);tb.setAttribute("aria-pressed",n==="dark")});
+  // brand marquee
+  var B=["Apple","Samsung","vivo","iQOO","OPPO","realme","OnePlus","Xiaomi","Redmi","POCO","Motorola","Nothing","Infinix","HP","Dell","Lenovo","ASUS","Acer","MSI","Microsoft","Avita"];
+  var h=B.map(function(b){return "<span>"+b+"</span>"}).join("");
+  $("track").innerHTML=reduced?h:h+h;
+  // directions in dock
+  $("dockdir").href=$("dir").href;
+  // scroll progress
+  var pr=$("prog"),tick=false;
+  function upd(){var m=document.documentElement.scrollHeight-innerHeight;pr.style.transform="scaleX("+(m>0?Math.min(scrollY/m,1):0)+")";tick=false}
+  addEventListener("scroll",function(){if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});upd();
+  // nav scrollspy
+  if("IntersectionObserver" in window){
+    var links={};document.querySelectorAll("nav a").forEach(function(a){links[a.getAttribute("href").slice(1)]=a});
+    var spy=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){Object.keys(links).forEach(function(k){links[k].classList.toggle("active",k===e.target.id)})}})},{rootMargin:"-45% 0px -50% 0px"});
+    Object.keys(links).forEach(function(k){var el=document.getElementById(k);if(el)spy.observe(el)});
+    // animated counters
+    if(!reduced){
+      var cio=new IntersectionObserver(function(es){es.forEach(function(e){
+        if(!e.isIntersecting)return;cio.unobserve(e.target);
+        var el=e.target,to=parseFloat(el.dataset.to),dec=+el.dataset.dec||0,t0=null;
+        function step(t){t0=t0||t;var k=Math.min((t-t0)/1200,1),v=to*(1-Math.pow(1-k,3));el.textContent=v.toFixed(dec);if(k<1)requestAnimationFrame(step)}
+        requestAnimationFrame(step)})},{threshold:.6});
+      document.querySelectorAll("[data-to]").forEach(function(el){el.textContent=(0).toFixed(+el.dataset.dec||0);cio.observe(el)});
+    }
+  }
+})();
+
+(function(){
+  var reduced=matchMedia("(prefers-reduced-motion:reduce)").matches;
+  // rotating headline word
+  var rot=$("rot"),W=["phone","laptop","all-in-one PC"],wi=0;
+  if(!reduced){setInterval(function(){
+    rot.classList.add("out");
+    setTimeout(function(){wi=(wi+1)%W.length;rot.textContent=W[wi];rot.classList.remove("out")},350);
+  },2800)}
+  // soft parallax on background glows
+  if(!reduced&&matchMedia("(pointer:fine)").matches){
+    var ob=document.querySelector(".orbs");
+    addEventListener("pointermove",function(e){
+      ob.style.setProperty("--px",((e.clientX/innerWidth-.5)*-36).toFixed(1)+"px");
+      ob.style.setProperty("--py",((e.clientY/innerHeight-.5)*-36).toFixed(1)+"px");
+    },{passive:true});
+  }
+  // repair enquiry
+  document.querySelectorAll("#chips .chip").forEach(function(c){
+    c.addEventListener("click",function(){c.setAttribute("aria-pressed",c.getAttribute("aria-pressed")!=="true")});
+  });
+  $("rsend").addEventListener("click",function(){
+    var picked=[].slice.call(document.querySelectorAll("#chips .chip[aria-pressed='true']")).map(function(c){return c.textContent});
+    var d=$("rdev").value.trim(),er=$("rerr");
+    if(!picked.length){er.textContent="Tap at least one problem above.";return}
+    if(!validModel(d)||d.split(/\s+/).length<2){er.textContent="Enter the brand and model, for example Redmi Note 11.";$("rdev").focus();return}
+    er.textContent="";
+    openWA("Hi The Mobile Zone, I need a repair.\nDevice: "+d+"\nProblem: "+picked.join(", ")+"\nCan you tell me what it would involve?");
+  });
+})();
+</script>
+</body>
+</html>
